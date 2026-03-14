@@ -1,0 +1,18 @@
+param,range_tested,accuracy,macro_f1,trending_recall,mr_recall,accepted,note
+baseline,"{'n_estimators': (50, 300), 'max_depth': (2, 6), 'learning_rate': (0.005, 0.15), 'num_leaves': (4, 63), 'min_child_samples': (20, 100), 'subsample': (0.5, 1.0), 'colsample_bytree': (0.4, 1.0), 'reg_alpha': (0.001, 5.0), 'reg_lambda': (0.001, 5.0)}",0.5758,0.4473,0.3225,0.257,True,starting point
+n_estimators,"(50, 400)",0.5393,0.3981,0.2656,0.1983,False,rejected - no improvement
+n_estimators,"(50, 500)",0.5602,0.3683,0.2114,0.1061,False,rejected - no improvement
+max_depth,"(2, 7)",0.5805,0.4167,0.2846,0.1648,False,rejected - no improvement
+max_depth,"(2, 8)",0.5503,0.3945,0.2954,0.1425,False,rejected - no improvement
+num_leaves,"(4, 75)",0.567,0.4386,0.3279,0.2374,False,rejected - no improvement
+num_leaves,"(4, 95)",0.5545,0.4185,0.271,0.2318,False,rejected - no improvement
+num_leaves,"(4, 127)",0.5524,0.4211,0.3225,0.2095,False,rejected - no improvement
+min_child_samples,"(10, 100)",0.5539,0.4022,0.2873,0.1676,False,rejected - no improvement
+min_child_samples,"(5, 100)",0.5555,0.3864,0.2087,0.1704,False,rejected - no improvement
+subsample,"(0.4, 1.0)",0.5758,0.4473,0.3225,0.257,False,rejected - no improvement
+subsample,"(0.3, 1.0)",0.5758,0.4473,0.3225,0.257,False,rejected - no improvement
+colsample_bytree,"(0.3, 1.0)",0.5722,0.4459,0.336,0.2514,False,rejected - no improvement
+colsample_bytree,"(0.2, 1.0)",0.5591,0.4288,0.3306,0.2179,False,rejected - no improvement
+reg_alpha,"(0.001, 10.0)",0.5711,0.4125,0.2981,0.162,False,rejected - no improvement
+reg_alpha,"(0.0001, 10.0)",0.5831,0.442,0.3767,0.1844,False,rejected - no improvement
+reg_lambda,"(0.001, 10.0)",0.6008,0.4486,0.3767,0.1676,True,ACCEPTED - improvement
